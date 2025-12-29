@@ -1,0 +1,61 @@
+{
+  "name": "Course",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Course title"
+    },
+    "skill_type": {
+      "type": "string",
+      "enum": [
+        "reading",
+        "writing",
+        "listening",
+        "speaking"
+      ],
+      "description": "IELTS skill category"
+    },
+    "description": {
+      "type": "string",
+      "description": "Course description"
+    },
+    "duration": {
+      "type": "string",
+      "description": "Course duration"
+    },
+    "lessons_count": {
+      "type": "number",
+      "description": "Number of lessons"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "description": "Difficulty level"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Course thumbnail image"
+    },
+    "content": {
+      "type": "string",
+      "description": "Rich text course content"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "title",
+    "skill_type"
+  ]
+}

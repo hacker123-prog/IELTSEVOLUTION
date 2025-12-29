@@ -1,0 +1,51 @@
+{
+  "name": "PracticeTest",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Test title"
+    },
+    "skill_type": {
+      "type": "string",
+      "enum": [
+        "reading",
+        "writing",
+        "listening",
+        "speaking",
+        "full"
+      ],
+      "description": "IELTS skill category"
+    },
+    "description": {
+      "type": "string"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "description": "Test duration in minutes"
+    },
+    "questions_count": {
+      "type": "number"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ]
+    },
+    "is_free": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "title",
+    "skill_type"
+  ]
+}

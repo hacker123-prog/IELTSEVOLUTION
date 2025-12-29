@@ -1,0 +1,51 @@
+{
+  "name": "ielts-evolution",
+  "version": "1.0.0",
+  "private": true,
+  "proxy": "http://localhost:3001",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "cross-env NODE_OPTIONS=--max_old_space_size=12288 GENERATE_SOURCEMAP=false react-scripts build",
+    "build:local": "react-scripts build",
+    "analyze": "node scripts/analyze.js",
+    "smoke": "node scripts/smoke.js",
+    "deploy:staging": "node scripts/deploy-staging.js",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.12",
+    "framer-motion": "^12.23.26",
+    "lucide-react": "^0.559.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-router-dom": "^7.10.1",
+    "react-scripts": "^5.0.1",
+    "sonner": "^2.0.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "autoprefixer": "^10.4.14",
+    "cross-env": "^10.1.0",
+    "postcss": "^8.4.31",
+    "source-map-explorer": "^2.5.3",
+    "tailwindcss": "^3.3.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version"
+    ]
+  },
+  "overrides": {
+    "nth-check": "2.0.1",
+    "webpack-dev-server": "4.15.0"
+  }
+}

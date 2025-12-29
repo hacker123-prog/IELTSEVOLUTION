@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "title": "IELTS Reading Mastery",
+    "skill_type": "reading",
+    "description": "Master reading comprehension with proven strategies and practice tests",
+    "duration": "8 weeks",
+    "lessons_count": 24,
+    "difficulty": "intermediate",
+    "image_url": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80",
+    "content": "Comprehensive reading course covering all question types",
+    "is_featured": true,
+    "is_active": true,
+    "updatedAt": "2025-12-20T09:10:45.247Z"
+  },
+  {
+    "id": 2,
+    "title": "IELTS Writing Excellence",
+    "skill_type": "writing",
+    "description": "Achieve band 7+ with expert writing techniques and feedback",
+    "duration": "10 weeks",
+    "lessons_count": 30,
+    "difficulty": "advanced",
+    "image_url": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&q=80",
+    "content": "Advanced writing strategies for Task 1 and Task 2",
+    "is_featured": true,
+    "is_active": true
+  },
+  {
+    "id": 3,
+    "title": "IELTS Listening Skills",
+    "skill_type": "listening",
+    "description": "Improve listening comprehension with authentic materials",
+    "duration": "6 weeks",
+    "lessons_count": 20,
+    "difficulty": "beginner",
+    "image_url": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=800&q=80",
+    "content": "Build listening skills from foundation to advanced",
+    "is_featured": true,
+    "is_active": true
+  },
+  {
+    "id": 4,
+    "title": "IELTS Speaking Confidence",
+    "skill_type": "speaking",
+    "description": "Develop fluency and confidence for the speaking test",
+    "duration": "8 weeks",
+    "lessons_count": 25,
+    "difficulty": "intermediate",
+    "image_url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80",
+    "content": "Practice speaking with native speakers and get feedback",
+    "is_featured": true,
+    "is_active": true
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "title": "Full IELTS Practice Test 1",
+    "test_type": "full",
+    "difficulty": "intermediate",
+    "duration": "180 minutes",
+    "sections": [
+      "reading",
+      "writing",
+      "listening",
+      "speaking"
+    ],
+    "description": "Complete IELTS practice test with all four sections",
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "title": "Reading Practice Test",
+    "test_type": "reading",
+    "difficulty": "advanced",
+    "duration": "60 minutes",
+    "sections": [
+      "reading"
+    ],
+    "description": "Academic reading practice with challenging passages",
+    "is_active": true
+  },
+  {
+    "id": 3,
+    "title": "Listening Practice Test",
+    "test_type": "full",
+    "difficulty": "beginner",
+    "duration": "60 minutes",
+    "sections": [
+      "reading"
+    ],
+    "description": "Academic listening practice ",
+    "is_active": true,
+    "createdAt": "2025-12-15T05:33:03.348Z"
+  },
+  {
+    "id": 4,
+    "title": "Speaking Practice Test",
+    "test_type": "full",
+    "difficulty": "beginner",
+    "duration": "60 minutes",
+    "sections": [
+      "reading"
+    ],
+    "description": "Academic Speaking practice",
+    "is_active": true,
+    "createdAt": "2025-12-20T09:14:11.398Z"
+  }
+]

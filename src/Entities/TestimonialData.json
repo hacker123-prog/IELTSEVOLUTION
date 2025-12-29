@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Johnson",
+    "band_score": 8.5,
+    "image_url": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80",
+    "testimonial": "IELTS Evolution helped me achieve my dream score! The structured approach and expert feedback were invaluable.",
+    "country": "United States",
+    "is_featured": true,
+    "is_approved": true
+  },
+  {
+    "id": 2,
+    "name": "Michael Chen",
+    "band_score": 9.0,
+    "image_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+    "testimonial": "I got a perfect score thanks to the comprehensive practice materials and personalized guidance.",
+    "country": "China",
+    "is_featured": true,
+    "is_approved": true
+  }
+]
